@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31005.135
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Core_React_Form", "Core_React_Form\Core_React_Form.csproj", "{3533FA2D-7C49-4B93-ABD4-5B7E6CA61D61}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3533FA2D-7C49-4B93-ABD4-5B7E6CA61D61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3533FA2D-7C49-4B93-ABD4-5B7E6CA61D61}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3533FA2D-7C49-4B93-ABD4-5B7E6CA61D61}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3533FA2D-7C49-4B93-ABD4-5B7E6CA61D61}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4C5DE278-605A-4915-90B8-8FF1C37ED58D}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,4 @@
+D:\Practice\Asp_DailyPracactice\Employee-Details\BusinessLayer\obj\Debug\netstandard2.0\BusinessLayer.csprojAssemblyReference.cache
+D:\Practice\Asp_DailyPracactice\Employee-Details\BusinessLayer\obj\Debug\netstandard2.0\BusinessLayer.AssemblyInfoInputs.cache
+D:\Practice\Asp_DailyPracactice\Employee-Details\BusinessLayer\obj\Debug\netstandard2.0\BusinessLayer.AssemblyInfo.cs
+D:\Practice\Asp_DailyPracactice\Employee-Details\BusinessLayer\obj\Debug\netstandard2.0\BusinessLayer.csproj.CoreCompileInputs.cache

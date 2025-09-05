@@ -1,0 +1,13 @@
+﻿@{
+    ViewBag.Title = "Home Page";
+}
+<div>
+    <h2>Countries List</h2>
+    <ul>
+        @foreach (string strCountry in ViewBag.Countries)
+        {
+        <li>@strCountry</li>
+        }
+
+    </ul>
+</div>

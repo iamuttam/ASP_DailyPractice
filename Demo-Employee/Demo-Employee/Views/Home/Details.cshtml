@@ -1,0 +1,36 @@
+﻿@model Demo_Employee.Models.Employee
+
+@{
+    ViewBag.Title = "Employee Details";
+}
+
+<h2>Employee Details</h2>
+<table>
+    <tr>
+        <td>
+            <b>Employee Id:</b>
+        </td>
+        <td>@Model.id</td>
+    </tr>
+    <tr>
+        <td>
+            <b>Employee Name:</b>
+        </td>
+        <td>@Model.name</td>
+    </tr>
+    <tr>
+        <td>
+            <b>Employee Sal:</b>
+        </td>
+        <td>@Model.sal</td>
+    </tr>
+    <tr>
+        <td>
+            <b>Employee Age:</b>
+        </td>
+        <td>@Model.age</td>
+    </tr>
+
+</table>
+
+@Html.ActionLink("Back to List", "Index")

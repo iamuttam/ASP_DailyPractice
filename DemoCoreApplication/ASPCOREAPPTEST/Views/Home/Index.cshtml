@@ -1,0 +1,60 @@
+﻿@model IEnumerable<Employee>
+@{
+
+    ViewBag.Title = "Employee Details";
+}
+
+@* <table>
+        <thead>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Departmrnt</th>
+        </tr>
+        </thead>
+        <tbody>
+            @foreach (var employee in Model)
+            {
+            <tr>
+                <td>@employee.Id</td>
+
+                <td>@employee.Name</td>
+
+                <td>@employee.Email</td>
+
+                <td>@employee.Department</td>
+            </tr>
+            }
+        </tbody>
+    </table>*@
+   
+<div class="card-deck">
+    <a asp-controller="home" asp-action="Create">Create</a> |
+    <a asp-controller="home" asp-action="Index">List</a>
+    @foreach (var employee in Model)
+    {
+        <div class="card-deck m-3">
+            <div class="card-header">
+
+                <h3>@employee.Name</h3>
+            </div>
+            <img class="card-img-top" src="~/images/home.jpg" asp-append-version="true" />
+            <div class="card-footer text-center">
+                <a asp-controller="home" asp-action="details" asp-route-id="@employee.Id">View</a>
+
+                @* <a href=" @Url.Action("details","home", new { id=employee.Id})"
+                      class="btn" >Show</a>
+                    @Html.ActionLink("View", "details","home",new{id=employee.Id});
+                    <button><a href="/Home/Details/@employee.Id" class=" btn btn-primary">View</a></button>*@
+
+                <a href="#" class=" btn btn-primary">Edit</a>
+                <a href="#" class=" btn btn-primary">Delete</a>
+
+            </div>
+        </div>
+    }
+</div>
+
+
+

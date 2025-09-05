@@ -1,0 +1,20 @@
+﻿@model IEnumerable< Demo_Employee.Models.Employee>
+@using Demo_Employee.Models;
+
+@{
+    ViewBag.Title = "Employee Details";
+}
+
+<h2>Employee Details</h2>
+<div style="font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif">
+        <ul>
+            @foreach (Employee employee in @Model)
+            {
+            <li>
+                 @Html.ActionLink(employee.name, "Details", new { id = employee.id })
+            </li>
+            }
+           
+        </ul>    
+</div>
+

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31005.135
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CRUD_With_React", "CRUD_With_React\CRUD_With_React.csproj", "{34FE651A-B25F-4BCE-8312-936085E98CAC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{34FE651A-B25F-4BCE-8312-936085E98CAC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{34FE651A-B25F-4BCE-8312-936085E98CAC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{34FE651A-B25F-4BCE-8312-936085E98CAC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{34FE651A-B25F-4BCE-8312-936085E98CAC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {89BD20EB-3806-4C34-93FA-178ECC8D6D86}
+	EndGlobalSection
+EndGlobal

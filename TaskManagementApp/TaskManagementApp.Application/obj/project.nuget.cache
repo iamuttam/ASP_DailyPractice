@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "GvVD81pDvR7ZmmQ4mHmbiSPaaHUGBjemMO9sGfEFTicE62TFNP3O+tWJNqee5RswueVtmYeh9YxFWZMcVlTqdA==",
+  "success": true,
+  "projectFilePath": "D:\\Practice\\ASP_DailyPractice\\TaskManagementApp\\TaskManagementApp.Application\\TaskManagementApp.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\uttam\\.nuget\\packages\\microsoft.netcore.platforms\\1.1.0\\microsoft.netcore.platforms.1.1.0.nupkg.sha512",
+    "C:\\Users\\uttam\\.nuget\\packages\\netstandard.library\\2.0.3\\netstandard.library.2.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

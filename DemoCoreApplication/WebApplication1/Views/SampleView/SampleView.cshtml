@@ -1,0 +1,29 @@
+﻿
+
+@{
+    ViewData["Title"] = "SampleView";
+
+}
+
+<h1>SampleView</h1>
+@ViewBag.CurrentDateAndTime
+
+@foreach (String str in ViewBag.Countries)
+{
+    <li>@str</li>
+
+}
+
+
+
+@{<!--var item = ViewData["std"] as Student;-->
+    var item = ViewBag.std;
+    <hr />
+    <h3>Student Details</h3>
+
+    <h4>Name:@item.Name</h4>
+    <h4>Age:@item.Age</h4>
+    <h4>Gender:@item.Gender</h4>
+
+}
+

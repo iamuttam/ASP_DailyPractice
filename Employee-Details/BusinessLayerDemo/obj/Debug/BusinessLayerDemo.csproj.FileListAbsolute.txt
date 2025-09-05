@@ -1,0 +1,12 @@
+D:\Practice\Asp_DailyPracactice\Employee-Details\BusinessLayerDemo\bin\Debug\BusinessLayerDemo.dll
+D:\Practice\Asp_DailyPracactice\Employee-Details\BusinessLayerDemo\bin\Debug\BusinessLayerDemo.pdb
+D:\Practice\Asp_DailyPracactice\Employee-Details\BusinessLayerDemo\obj\Debug\BusinessLayerDemo.csprojAssemblyReference.cache
+D:\Practice\Asp_DailyPracactice\Employee-Details\BusinessLayerDemo\obj\Debug\BusinessLayerDemo.csproj.CoreCompileInputs.cache
+D:\Practice\Asp_DailyPracactice\Employee-Details\BusinessLayerDemo\obj\Debug\BusinessLayerDemo.dll
+D:\Practice\Asp_DailyPracactice\Employee-Details\BusinessLayerDemo\obj\Debug\BusinessLayerDemo.pdb
+D:\Practice\ASP_DailyPractice\Employee-Details\BusinessLayerDemo\bin\Debug\BusinessLayerDemo.dll
+D:\Practice\ASP_DailyPractice\Employee-Details\BusinessLayerDemo\bin\Debug\BusinessLayerDemo.pdb
+D:\Practice\ASP_DailyPractice\Employee-Details\BusinessLayerDemo\obj\Debug\BusinessLayerDemo.csprojAssemblyReference.cache
+D:\Practice\ASP_DailyPractice\Employee-Details\BusinessLayerDemo\obj\Debug\BusinessLayerDemo.csproj.CoreCompileInputs.cache
+D:\Practice\ASP_DailyPractice\Employee-Details\BusinessLayerDemo\obj\Debug\BusinessLayerDemo.dll
+D:\Practice\ASP_DailyPractice\Employee-Details\BusinessLayerDemo\obj\Debug\BusinessLayerDemo.pdb

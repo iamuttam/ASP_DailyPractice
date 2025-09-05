@@ -1,0 +1,20 @@
+D:\Practice\ASP_DailyPractice\CURD_Operation _With_React\CURD_Operation _With_React\bin\Debug\netcoreapp3.1\appsettings.Development.json
+D:\Practice\ASP_DailyPractice\CURD_Operation _With_React\CURD_Operation _With_React\bin\Debug\netcoreapp3.1\appsettings.json
+D:\Practice\ASP_DailyPractice\CURD_Operation _With_React\CURD_Operation _With_React\bin\Debug\netcoreapp3.1\CURD_Operation _With_React.exe
+D:\Practice\ASP_DailyPractice\CURD_Operation _With_React\CURD_Operation _With_React\bin\Debug\netcoreapp3.1\CURD_Operation _With_React.deps.json
+D:\Practice\ASP_DailyPractice\CURD_Operation _With_React\CURD_Operation _With_React\bin\Debug\netcoreapp3.1\CURD_Operation _With_React.runtimeconfig.json
+D:\Practice\ASP_DailyPractice\CURD_Operation _With_React\CURD_Operation _With_React\bin\Debug\netcoreapp3.1\CURD_Operation _With_React.runtimeconfig.dev.json
+D:\Practice\ASP_DailyPractice\CURD_Operation _With_React\CURD_Operation _With_React\bin\Debug\netcoreapp3.1\CURD_Operation _With_React.dll
+D:\Practice\ASP_DailyPractice\CURD_Operation _With_React\CURD_Operation _With_React\bin\Debug\netcoreapp3.1\CURD_Operation _With_React.pdb
+D:\Practice\ASP_DailyPractice\CURD_Operation _With_React\CURD_Operation _With_React\obj\Debug\netcoreapp3.1\CURD_Operation _With_React.csprojAssemblyReference.cache
+D:\Practice\ASP_DailyPractice\CURD_Operation _With_React\CURD_Operation _With_React\obj\Debug\netcoreapp3.1\CURD_Operation _With_React.AssemblyInfoInputs.cache
+D:\Practice\ASP_DailyPractice\CURD_Operation _With_React\CURD_Operation _With_React\obj\Debug\netcoreapp3.1\CURD_Operation _With_React.AssemblyInfo.cs
+D:\Practice\ASP_DailyPractice\CURD_Operation _With_React\CURD_Operation _With_React\obj\Debug\netcoreapp3.1\CURD_Operation _With_React.csproj.CoreCompileInputs.cache
+D:\Practice\ASP_DailyPractice\CURD_Operation _With_React\CURD_Operation _With_React\obj\Debug\netcoreapp3.1\CURD_Operation _With_React.MvcApplicationPartsAssemblyInfo.cache
+D:\Practice\ASP_DailyPractice\CURD_Operation _With_React\CURD_Operation _With_React\obj\Debug\netcoreapp3.1\staticwebassets\CURD_Operation _With_React.StaticWebAssets.Manifest.cache
+D:\Practice\ASP_DailyPractice\CURD_Operation _With_React\CURD_Operation _With_React\obj\Debug\netcoreapp3.1\staticwebassets\CURD_Operation _With_React.StaticWebAssets.xml
+D:\Practice\ASP_DailyPractice\CURD_Operation _With_React\CURD_Operation _With_React\obj\Debug\netcoreapp3.1\scopedcss\bundle\CURD_Operation _With_React.styles.css
+D:\Practice\ASP_DailyPractice\CURD_Operation _With_React\CURD_Operation _With_React\obj\Debug\netcoreapp3.1\CURD_Operation _With_React.RazorTargetAssemblyInfo.cache
+D:\Practice\ASP_DailyPractice\CURD_Operation _With_React\CURD_Operation _With_React\obj\Debug\netcoreapp3.1\CURD_Operation _With_React.dll
+D:\Practice\ASP_DailyPractice\CURD_Operation _With_React\CURD_Operation _With_React\obj\Debug\netcoreapp3.1\CURD_Operation _With_React.pdb
+D:\Practice\ASP_DailyPractice\CURD_Operation _With_React\CURD_Operation _With_React\obj\Debug\netcoreapp3.1\CURD_Operation _With_React.genruntimeconfig.cache
